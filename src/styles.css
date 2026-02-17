@@ -1,0 +1,5 @@
+html, body { height: 100%; margin: 0; font-family: Roboto, Arial, sans-serif; }
+.page { padding: 16px; display: grid; gap: 16px; }
+.cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); }
+.table-wrap { overflow: auto; }
+.mat-mdc-form-field { width: 100%; }
