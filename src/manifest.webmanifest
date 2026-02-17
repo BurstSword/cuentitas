@@ -1,0 +1,9 @@
+{
+  "name": "Cuentitas",
+  "short_name": "Cuentitas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#3f51b5",
+  "icons": []
+}
